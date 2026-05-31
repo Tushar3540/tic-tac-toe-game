@@ -1,0 +1,75 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+.cross{
+    display:  flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    z-index: 2;
+}
+
+.circle{
+    display:  flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    z-index: 2;
+} 
+.one{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.two{
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+.three{
+    grid-column: 3/3;
+    grid-row: 1/2;
+}
+.four{
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.five{
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.six{
+    grid-column: 3/3;
+    grid-row: 2/3;
+}
+.seven{
+    grid-column: 1/2;
+    grid-row: 3/3;
+}
+.eight{
+    grid-column: 2/3;
+    grid-row: 3/3;
+}
+.nine{
+    grid-column: 3/3;
+    grid-row: 3/3;
+}
+p{
+    margin: auto;
+}
+.box{
+    display: grid;
+    grid-template-rows: 100px 100px 100px;
+    grid-template-columns: 100px 100px 100px;
+    height: 300px;
+    width: 300px;
+    margin: auto;
+    z-index: -1;
+    background-color: antiquewhite;
+    /* border: 2px solid black; */
+}
+
+.cell{
+    border: 2px solid black;
+}

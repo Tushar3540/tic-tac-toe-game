@@ -1,0 +1,24 @@
+# Tic Tac Toe
+
+A browser-based Tic Tac Toe game built using HTML, CSS, and JavaScript.
+
+## Screenshot
+
+![Tic Tac Toe Screenshot](screenshot.png)
+
+## Features
+- Two-player gameplay
+- Win and draw detection
+- Interactive UI
+- Game reset functionality
+- Responsive design
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Live Demo
+
+## Author
+Tushar Rawat
